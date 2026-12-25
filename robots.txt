@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ved-manpower-service-7t2vwmtij-f4-5ff5.vercel.app/sitemap.xml
