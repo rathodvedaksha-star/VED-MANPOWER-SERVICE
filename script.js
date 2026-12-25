@@ -8,7 +8,7 @@
 // Example format: 919876543210
 // Do not include + or spaces.
 
-const WHATSAPP_NUMBER = "917259988360";
+const WHATSAPP_NUMBER = "917259988360"; // Replace with your WhatsApp number
 
 // ========================================
 // MOBILE NAVIGATION
