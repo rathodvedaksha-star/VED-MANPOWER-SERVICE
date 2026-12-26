@@ -1234,3 +1234,25 @@ h2 {
   }
 }
 
+/* RV EVENTS HERO BRANDING */
+.hero-brand-note {
+  margin-top: 28px;
+  padding-left: 15px;
+  border-left: 3px solid #d8b66c;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hero-brand-note strong {
+  color: #d8b66c;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+}
+
+.hero-brand-note span {
+  color: #ffffff;
+  font-size: 13px;
+}
+
+
